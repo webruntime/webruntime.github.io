@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#10131b">
+    <title>Camera Preview Lab</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <main class="app-shell">
+      <header class="topbar">
+        <a class="brand" href="#" aria-label="Camera Preview Lab home">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none">
+              <rect x="3" y="6" width="18" height="13" rx="3" stroke="currentColor" stroke-width="1.7"/>
+              <path d="m8 6 1.2-2h5.6L16 6M10 12.5a2.5 2.5 0 1 0 5 0 2.5 2.5 0 0 0-5 0Z" stroke="currentColor" stroke-width="1.7"/>
+            </svg>
+          </span>
+          <span>FRAME<span class="brand-light">/</span>LAB</span>
+        </a>
+        <div class="topbar-meta"><span class="live-dot"></span> LOCAL CAMERA TEST</div>
+      </header>
+
+      <section class="intro">
+        <div class="eyebrow"><span class="eyebrow-line"></span> CAMERA PREVIEW TESTAPP <span class="eyebrow-line"></span></div>
+        <h1>DUAL CAMERA PREVIEW</h1>
+        <p class="intro-copy">Preview two cameras at once. Choose a device for each view and compare your feeds side by side.</p>
+        <p class="device-note" id="device-note">Loading cameras...</p>
+      </section>
+
+      <section class="previews" aria-label="Camera previews">
+        <article class="camera-card" aria-labelledby="camera-one-title">
+          <div class="card-heading">
+            <div class="card-title-wrap">
+              <span class="camera-index">01</span>
+              <h2 id="camera-one-title">Camera one</h2>
+            </div>
+            <span class="status-pill" id="status-one"><span class="status-dot"></span><span class="status-text">NOT CONNECTED</span></span>
+          </div>
+          <div class="video-frame" id="frame-one">
+            <video id="video-one" autoplay playsinline muted></video>
+            <div class="preview-placeholder" id="placeholder-one">
+              <div class="placeholder-icon" aria-hidden="true">
+                <svg viewBox="0 0 48 48" fill="none">
+                  <rect x="7" y="12" width="34" height="25" rx="5" stroke="currentColor" stroke-width="1.5"/>
+                  <path d="m30 20 8-4v17l-8-4M18 24.5a6 6 0 1 0 12 0 6 6 0 0 0-12 0Z" stroke="currentColor" stroke-width="1.5"/>
+                </svg>
+              </div>
+              <span class="placeholder-label">AWAITING CAMERA</span>
+              <span class="placeholder-hint">Select a device below to begin</span>
+            </div>
+            <span class="frame-corner corner-tl"></span><span class="frame-corner corner-tr"></span>
+            <span class="frame-corner corner-bl"></span><span class="frame-corner corner-br"></span>
+            <span class="frame-label">FEED 01</span>
+          </div>
+          <div class="device-control">
+            <label for="device-one">INPUT DEVICE</label>
+            <div class="select-wrap">
+              <select id="device-one" disabled>
+                <option value="">Loading cameras...</option>
+              </select>
+              <svg viewBox="0 0 16 16" aria-hidden="true"><path d="m4 6 4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+          </div>
+          <p class="card-message" id="message-one" aria-live="polite">No camera selected</p>
+        </article>
+
+        <div class="compare-divider" aria-hidden="true"><span>VS</span></div>
+
+        <article class="camera-card" aria-labelledby="camera-two-title">
+          <div class="card-heading">
+            <div class="card-title-wrap">
+              <span class="camera-index">02</span>
+              <h2 id="camera-two-title">Camera two</h2>
+            </div>
+            <span class="status-pill" id="status-two"><span class="status-dot"></span><span class="status-text">NOT CONNECTED</span></span>
+          </div>
+          <div class="video-frame" id="frame-two">
+            <video id="video-two" autoplay playsinline muted></video>
+            <div class="preview-placeholder" id="placeholder-two">
+              <div class="placeholder-icon" aria-hidden="true">
+                <svg viewBox="0 0 48 48" fill="none">
+                  <rect x="7" y="12" width="34" height="25" rx="5" stroke="currentColor" stroke-width="1.5"/>
+                  <path d="m30 20 8-4v17l-8-4M18 24.5a6 6 0 1 0 12 0 6 6 0 0 0-12 0Z" stroke="currentColor" stroke-width="1.5"/>
+                </svg>
+              </div>
+              <span class="placeholder-label">AWAITING CAMERA</span>
+              <span class="placeholder-hint">Select a device below to begin</span>
+            </div>
+            <span class="frame-corner corner-tl"></span><span class="frame-corner corner-tr"></span>
+            <span class="frame-corner corner-bl"></span><span class="frame-corner corner-br"></span>
+            <span class="frame-label">FEED 02</span>
+          </div>
+          <div class="device-control">
+            <label for="device-two">INPUT DEVICE</label>
+            <div class="select-wrap">
+              <select id="device-two" disabled>
+                <option value="">Loading cameras...</option>
+              </select>
+              <svg viewBox="0 0 16 16" aria-hidden="true"><path d="m4 6 4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+          </div>
+          <p class="card-message" id="message-two" aria-live="polite">No camera selected</p>
+        </article>
+      </section>
+
+      <footer class="footer">
+        <span><span class="footer-led"></span> READY WHEN YOU ARE</span>
+        <span>BEST EXPERIENCED IN A SECURE CONTEXT <span class="footer-separator">/</span> HTTPS</span>
+      </footer>
+    </main>
+    <script src="app.js"></script>
+  </body>
+</html>
