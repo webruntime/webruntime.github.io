@@ -19,13 +19,13 @@
           </span>
           <span>FRAME<span class="brand-light">/</span>LAB</span>
         </a>
+        <div class="eyebrow"><span class="eyebrow-line"></span> CAMERA PREVIEW TESTAPP <span class="eyebrow-line"></span></div>
         <div class="topbar-meta"><span class="live-dot"></span> LOCAL CAMERA TEST</div>
       </header>
 
       <section class="intro">
-        <div class="eyebrow"><span class="eyebrow-line"></span> CAMERA PREVIEW TESTAPP <span class="eyebrow-line"></span></div>
-        <h1>DUAL CAMERA PREVIEW</h1>
-        <p class="intro-copy">Preview two cameras at once. Choose a device for each view and compare your feeds side by side.</p>
+        <h1>QUAD CAMERA PREVIEW</h1>
+        <p class="intro-copy">Preview four cameras at once. Choose a device for each view.</p>
         <p class="device-note" id="device-note">Loading cameras...</p>
       </section>
 
@@ -55,7 +55,10 @@
             <span class="frame-label">FEED 01</span>
           </div>
           <div class="device-control">
-            <label for="device-one">INPUT DEVICE</label>
+            <div class="device-control-head">
+              <label for="device-one">INPUT DEVICE</label>
+              <p class="card-message" id="message-one" aria-live="polite">No camera selected</p>
+            </div>
             <div class="select-wrap">
               <select id="device-one" disabled>
                 <option value="">Loading cameras...</option>
@@ -63,7 +66,6 @@
               <svg viewBox="0 0 16 16" aria-hidden="true"><path d="m4 6 4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
             </div>
           </div>
-          <p class="card-message" id="message-one" aria-live="polite">No camera selected</p>
         </article>
 
         <div class="compare-divider" aria-hidden="true"><span>VS</span></div>
@@ -93,7 +95,10 @@
             <span class="frame-label">FEED 02</span>
           </div>
           <div class="device-control">
-            <label for="device-two">INPUT DEVICE</label>
+            <div class="device-control-head">
+              <label for="device-two">INPUT DEVICE</label>
+              <p class="card-message" id="message-two" aria-live="polite">No camera selected</p>
+            </div>
             <div class="select-wrap">
               <select id="device-two" disabled>
                 <option value="">Loading cameras...</option>
@@ -101,14 +106,84 @@
               <svg viewBox="0 0 16 16" aria-hidden="true"><path d="m4 6 4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
             </div>
           </div>
-          <p class="card-message" id="message-two" aria-live="polite">No camera selected</p>
+        </article>
+
+        <article class="camera-card" aria-labelledby="camera-three-title">
+          <div class="card-heading">
+            <div class="card-title-wrap">
+              <span class="camera-index">03</span>
+              <h2 id="camera-three-title">Camera three</h2>
+            </div>
+            <span class="status-pill" id="status-three"><span class="status-dot"></span><span class="status-text">NOT CONNECTED</span></span>
+          </div>
+          <div class="video-frame" id="frame-three">
+            <video id="video-three" autoplay playsinline muted></video>
+            <div class="preview-placeholder" id="placeholder-three">
+              <div class="placeholder-icon" aria-hidden="true">
+                <svg viewBox="0 0 48 48" fill="none">
+                  <rect x="7" y="12" width="34" height="25" rx="5" stroke="currentColor" stroke-width="1.5"/>
+                  <path d="m30 20 8-4v17l-8-4M18 24.5a6 6 0 1 0 12 0 6 6 0 0 0-12 0Z" stroke="currentColor" stroke-width="1.5"/>
+                </svg>
+              </div>
+              <span class="placeholder-label">AWAITING CAMERA</span>
+              <span class="placeholder-hint">Select a device below to begin</span>
+            </div>
+            <span class="frame-corner corner-tl"></span><span class="frame-corner corner-tr"></span>
+            <span class="frame-corner corner-bl"></span><span class="frame-corner corner-br"></span>
+            <span class="frame-label">FEED 03</span>
+          </div>
+          <div class="device-control">
+            <div class="device-control-head">
+              <label for="device-three">INPUT DEVICE</label>
+              <p class="card-message" id="message-three" aria-live="polite">No camera selected</p>
+            </div>
+            <div class="select-wrap">
+              <select id="device-three" disabled>
+                <option value="">Loading cameras...</option>
+              </select>
+              <svg viewBox="0 0 16 16" aria-hidden="true"><path d="m4 6 4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+          </div>
+        </article>
+
+        <article class="camera-card" aria-labelledby="camera-four-title">
+          <div class="card-heading">
+            <div class="card-title-wrap">
+              <span class="camera-index">04</span>
+              <h2 id="camera-four-title">Camera four</h2>
+            </div>
+            <span class="status-pill" id="status-four"><span class="status-dot"></span><span class="status-text">NOT CONNECTED</span></span>
+          </div>
+          <div class="video-frame" id="frame-four">
+            <video id="video-four" autoplay playsinline muted></video>
+            <div class="preview-placeholder" id="placeholder-four">
+              <div class="placeholder-icon" aria-hidden="true">
+                <svg viewBox="0 0 48 48" fill="none">
+                  <rect x="7" y="12" width="34" height="25" rx="5" stroke="currentColor" stroke-width="1.5"/>
+                  <path d="m30 20 8-4v17l-8-4M18 24.5a6 6 0 1 0 12 0 6 6 0 0 0-12 0Z" stroke="currentColor" stroke-width="1.5"/>
+                </svg>
+              </div>
+              <span class="placeholder-label">AWAITING CAMERA</span>
+              <span class="placeholder-hint">Select a device below to begin</span>
+            </div>
+            <span class="frame-corner corner-tl"></span><span class="frame-corner corner-tr"></span>
+            <span class="frame-corner corner-bl"></span><span class="frame-corner corner-br"></span>
+            <span class="frame-label">FEED 04</span>
+          </div>
+          <div class="device-control">
+            <div class="device-control-head">
+              <label for="device-four">INPUT DEVICE</label>
+              <p class="card-message" id="message-four" aria-live="polite">No camera selected</p>
+            </div>
+            <div class="select-wrap">
+              <select id="device-four" disabled>
+                <option value="">Loading cameras...</option>
+              </select>
+              <svg viewBox="0 0 16 16" aria-hidden="true"><path d="m4 6 4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+          </div>
         </article>
       </section>
-
-      <footer class="footer">
-        <span><span class="footer-led"></span> READY WHEN YOU ARE</span>
-        <span>BEST EXPERIENCED IN A SECURE CONTEXT <span class="footer-separator">/</span> HTTPS</span>
-      </footer>
     </main>
     <script src="app.js"></script>
   </body>

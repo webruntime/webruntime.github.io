@@ -1,27 +1,14 @@
-const slots = [
-  {
-    select: document.querySelector("#device-one"),
-    video: document.querySelector("#video-one"),
-    frame: document.querySelector("#frame-one"),
-    placeholder: document.querySelector("#placeholder-one"),
-    status: document.querySelector("#status-one"),
-    message: document.querySelector("#message-one"),
-    stream: null,
-    selectionId: null,
-    requestId: 0,
-  },
-  {
-    select: document.querySelector("#device-two"),
-    video: document.querySelector("#video-two"),
-    frame: document.querySelector("#frame-two"),
-    placeholder: document.querySelector("#placeholder-two"),
-    status: document.querySelector("#status-two"),
-    message: document.querySelector("#message-two"),
-    stream: null,
-    selectionId: null,
-    requestId: 0,
-  },
-];
+const slots = ["one", "two", "three", "four"].map((name) => ({
+  select: document.querySelector(`#device-${name}`),
+  video: document.querySelector(`#video-${name}`),
+  frame: document.querySelector(`#frame-${name}`),
+  placeholder: document.querySelector(`#placeholder-${name}`),
+  status: document.querySelector(`#status-${name}`),
+  message: document.querySelector(`#message-${name}`),
+  stream: null,
+  selectionId: null,
+  requestId: 0,
+}));
 
 const deviceNote = document.querySelector("#device-note");
 let cameras = [];
@@ -29,6 +16,7 @@ const deviceSessions = new Map();
 
 function setMessage(slot, message, isError = false) {
   slot.message.textContent = message;
+  slot.message.title = message;
   slot.message.classList.toggle("error", isError);
 }
 
